@@ -1,0 +1,60 @@
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#ffb6c1,#ffe4e1);
+    font-family:Arial, sans-serif;
+}
+
+.sobre{
+    position:relative;
+    width:320px;
+    height:220px;
+    cursor:pointer;
+}
+
+.tapa{
+    position:absolute;
+    width:100%;
+    height:110px;
+    background:#e63946;
+    clip-path:polygon(0 0,100% 0,50% 100%);
+    transform-origin:top;
+    transition:1s;
+    z-index:3;
+}
+
+.carta{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+    text-align:center;
+    padding:20px;
+    box-sizing:border-box;
+    transform:translateY(50px);
+    opacity:0;
+    transition:1s;
+}
+
+.abierta .tapa{
+    transform:rotateX(160deg);
+}
+
+.abierta .carta{
+    transform:translateY(-40px);
+    opacity:1;
+}
+
+h2{
+    color:#e63946;
+}
+
+p{
+    color:#444;
+    font-size:18px;
+}
